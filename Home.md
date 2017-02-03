@@ -2,5 +2,5 @@
 
 ## Folder Architecture
 
-* PuTTY
+* [PuTTY Config](https://github.com/xinghc/config_repo/wiki/PuTTY-Config)
 * TeraTerm
