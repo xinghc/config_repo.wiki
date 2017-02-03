@@ -1,5 +1,3 @@
-# PuTTY Setting
-
 ## Verified Version
 
 Release 0.67 [Download Page](http://www.chiark.greenend.org.uk/~sgtatham/putty/releases/0.67.html)
